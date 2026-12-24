@@ -1,0 +1,6 @@
+{
+  "name": "Royal Clash Chess",
+  "description": "A tactical medieval chess game featuring dramatic cinematic battle and kill animations whenever a piece is captured.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
